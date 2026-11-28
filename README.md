@@ -11,9 +11,11 @@ One modular **classic Vim 8+** workspace for reading, editing and reviewing code
 cd /path/to/project && vim
 ```
 
-The installer backs up `~/.vimrc`, copies configuration files into `~/.vim/vim-workspace`, and writes a small `.vimrc` loader. It does **not** download plugins or modify existing installed plugins.
+The installer backs up `~/.vimrc`, copies configuration and theme files into `~/.vim/vim-workspace`, and writes a small `.vimrc` loader. It does **not** download plugins or modify existing installed plugins.
 
 Run without installing from the repository root: `vim -Nu "$PWD/vimrc"`.
+
+The theme is bundled in `colors/` and is installed automatically. Third-party plugins are **not** bundled.
 
 ## Optional plugins
 
@@ -73,3 +75,12 @@ config/git.vim
 scripts/install.sh
 tests/smoke.sh
 ```
+
+## Theme: Midnight Workspace
+
+This project includes `colors/midnight_workspace.vim` (pure Vimscript).
+The `vimrc` loads it automatically; no extra plugin is needed.
+For closest colors, use a true-color terminal (`:set termguicolors?`) and a dark terminal background.
+Vim cannot always paint the terminal pane a different background from the editor; terminal output and window appearance vary with the terminal emulator.
+To revert in the current session: `:colorscheme default`.
+

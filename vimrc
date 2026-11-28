@@ -4,3 +4,7 @@ for s:module in ['base', 'search', 'explorer', 'terminal', 'git']
   execute 'source' fnameescape(s:root . '/config/' . s:module . '.vim')
 endfor
 unlet s:module
+
+" Load Midnight Workspace theme from this repository.
+execute 'set runtimepath^=' . fnameescape(s:root)
+colorscheme midnight_workspace

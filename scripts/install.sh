@@ -6,8 +6,9 @@ if [ "$#" -ne 0 ]; then
 fi
 BASE="$(CDPATH='' cd -- "$(dirname -- "$0")/.." && pwd)"
 DEST="$HOME/.vim/vim-workspace"
-mkdir -p "$DEST/config"
+mkdir -p "$DEST/config" "$DEST/colors"
 cp "$BASE"/config/*.vim "$DEST/config/"
+cp "$BASE"/colors/*.vim "$DEST/colors/"
 cp "$BASE/vimrc" "$DEST/vimrc"
 if [ -f "$HOME/.vimrc" ]; then
   BACKUP="$HOME/.vimrc.backup.$(date +%Y%m%d%H%M%S)"
