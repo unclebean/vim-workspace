@@ -18,4 +18,6 @@ install_plugin ctrlp ctrlpvim/ctrlp.vim
 install_plugin grepper mhinz/vim-grepper
 install_plugin fugitive tpope/vim-fugitive
 install_plugin gitgutter airblade/vim-gitgutter
+install_plugin typescript-vim leafgarland/typescript-vim
+install_plugin vim-jsx-typescript peitalin/vim-jsx-typescript
 printf '\nInstalled. Restart Vim; run :helptags ALL if help is not yet indexed.\n'

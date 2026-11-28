@@ -9,7 +9,7 @@ set backspace=indent,eol,start
 set expandtab tabstop=2 shiftwidth=2 softtabstop=2 autoindent
 set ignorecase smartcase incsearch hlsearch
 set wildmenu wildmode=longest:full,full
-set autoread updatetime=1000
+set autoread updatetime=1000 lazyredraw redrawtime=500
 set path+=**
 set wildignore+=*/.git/*,*/node_modules/*,*/dist/*,*/build/*,*/target/*,*/.venv/*,*/__pycache__/*
 if has('persistent_undo')
@@ -32,3 +32,8 @@ nnoremap <silent> <C-h> <C-w>h
 nnoremap <silent> <C-j> <C-w>j
 nnoremap <silent> <C-k> <C-w>k
 nnoremap <silent> <C-l> <C-w>l
+augroup TSXPerformance
+  autocmd!
+  autocmd FileType typescript,typescriptreact
+        \ setlocal synmaxcol=120 nocursorline norelativenumber
+augroup END

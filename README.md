@@ -26,6 +26,8 @@ The theme is bundled in `colors/` and is installed automatically. Third-party pl
 | [Fugitive](https://github.com/tpope/vim-fugitive) | Git status/diff/blame | Git CLI status and `:!git diff` |
 | [Grepper](https://github.com/mhinz/vim-grepper) | Optional stand-alone plugin | Built-in `:VWSearch` remains default |
 | [GitGutter](https://github.com/airblade/vim-gitgutter) | Line-change gutter markers | No gutter marks |
+| [typescript-vim](https://github.com/leafgarland/typescript-vim) | Fast TypeScript syntax (recommended for large files) | Built-in Vim 9.1 TypeScript syntax |
+| [vim-jsx-typescript](https://github.com/peitalin/vim-jsx-typescript) | JSX syntax in `.tsx` files (requires typescript-vim) | Built-in typescriptreact syntax |
 
 Vim plugins can generally be installed under `~/.vim/pack/plugins/start/<plugin-name>/`, preserving their whole directory trees. No downloaded plugin code is included in this repository. Some features also require external `git` / `rg` and compatible Vim compile features. **Open source does not mean that employer policy authorizes manually copying or installing executable plugin code.** Use approved company distribution processes.
 
@@ -52,7 +54,7 @@ Vim plugins can generally be installed under `~/.vim/pack/plugins/start/<plugin-
 - `:Git diff` and `:Gdiffsplit` work when Fugitive is installed; otherwise use `:!git diff`.
 - `:pwd` checks the search root; `:cd /path/to/project` changes it.
 
-The built-in terminal needs Vim compiled with `+terminal`. The terminal buffer is hidden rather than killed so Claude can keep running. `autoread` / `checktime` refresh buffers with no unsaved local changes when Vim checks for external updates; this is not continuous filesystem watching. TypeScript and TSX syntax highlighting depends on Vim runtime support.
+The built-in terminal needs Vim compiled with `+terminal`. The terminal buffer is hidden rather than killed so Claude can keep running. `autoread` / `checktime` refresh buffers with no unsaved local changes when Vim checks for external updates; this is not continuous filesystem watching. TypeScript and TSX syntax highlighting uses the built-in Vim runtime by default; installing `typescript-vim` and `vim-jsx-typescript` is recommended for large files to avoid scroll lag.
 
 ## Test
 
